@@ -1,0 +1,12 @@
+{
+  "name": "httpkit",
+  "version": "1.0.0",
+  "title": "مكتبة httpkit: طلبات HTTP وخادم ويب صغير وقوالب بالعربي",
+  "description": "طلب نص أو JSON من رابط، إرسال JSON، تنزيل ملف، خادم ويب صغير بمسارات، وقوالب نصية. بدون أي حزمة خارجية.",
+  "entry": "httpkit_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": ["apl", "arabic", "http", "web", "server"],
+  "homepage": "https://github.com/AmmarBasha2011/apl-httpkit"
+}
